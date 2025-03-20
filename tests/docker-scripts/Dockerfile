@@ -17,7 +17,8 @@ WORKDIR /work/
 # Update packages list and install some build tools
 RUN set -eux; \
     apt-get update; \
-    apt-get install build-essential --yes;
+    apt-get install build-essential --yes; \
+    apt-get install python3-setuptools --yes;
 
 # print installed fonts for debugging
 RUN fc-list : family;
